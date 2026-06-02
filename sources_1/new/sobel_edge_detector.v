@@ -1,0 +1,25 @@
+`timescale 1 ps/ 1 ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company:
+// Engineer:
+//
+// Create Date: 04-16-2026 21:13:35
+// Design Name:
+// Module Name: sobel_edge_detector
+// Project Name:
+// Target Devices:
+// Tool Versions:
+// Description:
+//
+// Dependencies:
+//
+// Revision:
+// Additional Comments:
+//
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module sobel_edge_detector(
+
+    );
+endmodule

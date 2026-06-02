@@ -1,0 +1,20 @@
+// The following must be inserted into your Verilog file for this
+// core to be instantiated. Change the instance name and port connections
+// (in parentheses) to your own signal names.
+
+//----------- Begin Cut here for INSTANTIATION Template ---//INST_TAG
+fifo_5 your_instance_name (
+		.aclr (aclr),            //input    aclr
+		.wrclk (wrclk),          //input    wrclk
+		.rdclk (rdclk),          //input    rdclk
+		.data (data),            //input    [23:0]    data
+		.rdreq (rdreq),          //input    rdreq
+		.wrreq (wrreq),          //input    wrreq
+		.rdempty (rdempty),      //output    rdempty
+		.rdusedw (rdusedw),      //output    [14:0]    rdusedw
+		.wrfull (wrfull),        //output    wrfull
+		.wrusedw (wrusedw),      //output    [14:0]    wrusedw
+		.q (q)                   //output    [23:0]    q
+);
+
+// INST_TAG_END ------ End INSTANTIATION Template ---------

@@ -1,0 +1,25 @@
+`timescale 1 ps/ 1 ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company:
+// Engineer:
+//
+// Create Date: 03-11-2026 21:58:26
+// Design Name:
+// Module Name: i2c_ov5640
+// Project Name:
+// Target Devices:
+// Tool Versions:
+// Description:
+//
+// Dependencies:
+//
+// Revision:
+// Additional Comments:
+//
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module i2c_ov5640(
+
+    );
+endmodule

@@ -1,0 +1,25 @@
+`timescale 1 ps/ 1 ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company:
+// Engineer:
+//
+// Create Date: 03-15-2026 19:37:34
+// Design Name:
+// Module Name: image_address
+// Project Name:
+// Target Devices:
+// Tool Versions:
+// Description:
+//
+// Dependencies:
+//
+// Revision:
+// Additional Comments:
+//
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module image_address(
+
+    );
+endmodule
